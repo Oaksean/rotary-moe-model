@@ -1,0 +1,30 @@
+# RotaryMoE Requirements
+
+# Core dependencies
+torch>=2.0.0
+numpy>=1.24.0
+einops>=0.6.0
+
+# Training
+tqdm>=4.65.0
+transformers>=4.30.0
+datasets>=2.12.0
+
+# Visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Logging
+tensorboard>=2.13.0
+wandb>=0.15.0
+
+# Utilities
+pyyaml>=6.0
+safetensors>=0.3.0
+
+# Optional: Flash Attention (requires CUDA)
+# flash-attn>=2.0.0
+
+# Optional: Quantization
+# bitsandbytes>=0.39.0
+# auto-gptq>=0.2.0
